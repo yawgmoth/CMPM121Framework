@@ -1,21 +1,28 @@
 [
-   {
-       "name": "Easy",
-       "waves": 10,
-       "spawns": [
+    {
+        "name": "Easy",
+        "waves": 10,
+        "spawns": [
             {
                 "enemy": "zombie",
                 "count": "5 wave +",
                 "hp": "base 5 wave * +",
                 "delay": "5",
-                "sequence": [1,2,3],
+                "sequence": [
+                    1,
+                    2,
+                    3
+                ],
                 "location": "random"
             },
             {
                 "enemy": "skeleton",
                 "count": "wave 3 /",
                 "hp": "30 wave *",
-                "sequence": [2, 2],
+                "sequence": [
+                    2,
+                    2
+                ],
                 "location": "random red"
             },
             {
@@ -25,60 +32,73 @@
                 "location": "random bone"
             }
         ]
-   },
-   {
-       "name": "Medium",
-       "waves": 15,
-       "spawns": [
+    },
+    {
+        "name": "Medium",
+        "waves": 15,
+        "spawns": [
             {
                 "enemy": "zombie",
-                "count": "5 wave 2 * +",
-                "hp": "25 wave *",
-                "delay": "5",
-                "sequence": [1,2,3],
+                "count": "8 wave +",
+                "hp": "base 6 wave * +",
+                "delay": "4",
+                "sequence": [
+                    1,
+                    2,
+                    3
+                ],
                 "location": "random"
             },
             {
                 "enemy": "skeleton",
                 "count": "wave 2 /",
-                "hp": "25 wave *",
-                "sequence": [2, 2],
-                "location": "random red"
+                "hp": "40 wave *",
+                "sequence": [
+                    2,
+                    2
+                ],
+                "location": "random"
             },
             {
                 "enemy": "warlock",
-                "count": "wave 5 / 1 wave 5 % - *",
-                "hp": "75 50 wave * +",
-                "damage": "base 10 +",
-                "location": "random bone"
+                "count": "wave 4 / 1 wave 4 % - *",
+                "hp": "150 25 wave * +",
+                "location": "random"
             }
         ]
-   },
-   {
-       "name": "Endless",
-       "spawns": [
+    },
+    {
+        "name": "Hard",
+        "waves": 20,
+        "spawns": [
             {
                 "enemy": "zombie",
-                "count": "5 wave 3 * +",
-                "hp": "15 wave *",
-                "delay": "5",
-                "sequence": [1,2,3],
+                "count": "10 wave +",
+                "hp": "base 10 wave * +",
+                "delay": "3",
+                "sequence": [
+                    1,
+                    2,
+                    3
+                ],
                 "location": "random"
             },
             {
                 "enemy": "skeleton",
-                "count": "wave 4 /",
-                "hp": "20 wave *",
-                "sequence": [2, 2],
+                "count": "wave 3 /",
+                "hp": "50 wave *",
+                "sequence": [
+                    2,
+                    2
+                ],
                 "location": "random red"
             },
             {
                 "enemy": "warlock",
-                "count": "wave 10 / 1 wave 10 % - *",
-                "hp": "75 15 wave * +",
-                "damage": "base 5 -",
+                "count": "wave 3 / 1 wave 3 % - *",
+                "hp": "200 35 wave * +",
                 "location": "random bone"
             }
         ]
-   }
+    }
 ]
