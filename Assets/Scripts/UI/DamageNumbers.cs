@@ -9,6 +9,13 @@ public class DamageNumbers : MonoBehaviour
         EventBus.Instance.OnDamage += OnDamage;
     }
 
+    public void OnDestroy()
+    {
+        // Critical to remove subscriber as owning GameObject is destroyed,
+        // or else behaviors will duplicate while vestigal objects clutter game memory
+        EventBus.Instance.OnDamage -= OnDamage;
+    }
+
     // Update is called once per frame
     void Update()
     {
